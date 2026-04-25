@@ -254,6 +254,8 @@ importers:
 
   e2e/externals/fixtures/test-bundle: {}
 
+  e2e/externals/fixtures/test-dynamic-import: {}
+
   e2e/externals/fixtures/test-interop: {}
 
   e2e/externals/fixtures/test-lodash: {}
